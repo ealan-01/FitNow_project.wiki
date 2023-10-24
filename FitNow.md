@@ -58,7 +58,7 @@ FitNow is a fun and easy way to watch and plan your workouts. It helps you stay 
 ![login page](https://github.com/ealan-01/FitNow_project/blob/main/log%20in.png)
 
 ### FITnow Homepage :
-![main page](https://github.com/ealan-01/FitNow_project/blob/main/main%2.png)
+![main page](https://github.com/ealan-01/FitNow_project/blob/main/main%201.png)
 ![main page](https://github.com/ealan-01/FitNow_project/blob/main/main%202.png)
 
 ### FITnow Dashboard page :
