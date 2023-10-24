@@ -51,11 +51,22 @@ FitNow is a fun and easy way to watch and plan your workouts. It helps you stay 
 ***
 ## Project Screenshots:
 
-![Landing Page](./path_to_screenshot_1.jpg)
-_Description for the first screenshot._
+### FITnow Sign up page :
+![sign up page](https://github.com/ealan-01/FitNow_project/blob/main/sign%20up.png)
 
-![Dashboard](./path_to_screenshot_2.jpg)
-_Description for the second screenshot._
+### FITnow user Log in page :
+![login page](https://github.com/ealan-01/FitNow_project/blob/main/log%20in.png)
+
+### FITnow Homepage :
+![main page](https://github.com/ealan-01/FitNow_project/blob/main/main%2.png)
+![main page](https://github.com/ealan-01/FitNow_project/blob/main/main%202.png)
+
+### FITnow Dashboard page :
+![dashboard page](https://github.com/ealan-01/FitNow_project/blob/main/dach%201.png)
+![dashboard page](https://github.com/ealan-01/FitNow_project/blob/main/dash%202.png)
+
+### FITnow user profile page :
+![profile page](https://github.com/ealan-01/FitNow_project/blob/main/profile%20.png)
 ***
 ## How to Run the Website:
 1. Start the Server:
